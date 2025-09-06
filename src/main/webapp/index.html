@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Start Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/login.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <img src="img/logoSmartParking.svg" width="100" height="100" alt="logoSmartParking" class="logo">
+
+    <div class="container-negro">
+        <h2>Iniciar Sesión</h2>
+
+        <form action="validar" method="POST">
+            <input type="text" name="usuario" placeholder="Usuario" value="">
+            <input type="password" name="password" placeholder="Contraseña" value="">
+            <a href="olvido.jsp">¿Olvidaste tu contraseña?</a>
+            <input type="submit" value="Enviar">
+            <p class="cuenta">
+                ¿No tienes una cuenta?
+                <a href="registro.jsp">REGÍSTRATE</a>
+            </p>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,131 @@
+/* RESET GLOBAL */
+* {
+  box-sizing: border-box;
+}
+
+/* ESTILO GENERAL */
+body {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  margin: 0;
+}
+
+/* LOGO */
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 140px;
+  border-radius: 10px;
+}
+
+/* TÍTULO */
+h2 {
+  text-align: center;
+  color: white;
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin: 5px 0 30px;
+  text-shadow: 0 2px 4px #000;
+}
+
+/* CONTENEDOR DEL FORMULARIO */
+.container-negro {
+  background-color: #000;
+  padding: 80px 20px 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  width: 100%;
+  margin: auto;
+}
+
+/* FORMULARIO */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* CAMPOS DE ENTRADA */
+input[type="text"],
+input[type="password"],
+input[type="submit"] {
+  width: 90%;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: none;
+  font-size: 1rem;
+}
+
+/* BOTÓN DE ENVÍO */
+input[type="submit"] {
+  background-color: #0056B3;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #004494;
+}
+
+/* ENLACE Y TEXTO FINAL */
+form a {
+  padding: 15px;
+  color: #00f;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+form p {
+  color: white;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* MEDIA QUERY PARA PANTALLAS PEQUEÑAS */
+@media (max-width: 480px) {
+  .logo {
+  position: absolute;
+  top: 70px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 160px;
+  border-radius: 10px;
+}
+    
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 60px;
+  }
+
+  .container-negro {
+    padding: 160px 15px 20px;
+  }
+
+  input[type="text"],
+  input[type="password"],
+  input[type="submit"] {
+    width: 100%;
+    font-size: 1.2rem;
+    margin: 10px;
+  }
+  
+  form a {
+    font-size: 0.8rem;
+  }
+
+  form p {
+    font-size: 0.8rem;
+  }
+}
